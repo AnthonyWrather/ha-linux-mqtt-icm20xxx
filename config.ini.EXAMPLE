@@ -1,0 +1,21 @@
+[mqtt]
+
+broker = homeassistant.lan
+username = CHANGE_ME
+password = CHANGE_ME
+port = 1883
+timeout = 60
+
+[sensor]
+# TODO: Need to sort out I2C addressing with multiple sensors.
+pins = ["I2C"]                               # Must be an array. []
+types = ["ICM-20948"]                          # Must be an array. ["DHT11ICM-20948", "ICM-20649"]
+
+[homeassistant]
+
+device_names = ["IMU_AIAPIPI"]                   # Must compliment pin. ["name-one","name-two","name-three","name-four"]
+topic_base = homeassistant/sensor
+topic_config = conf
+topic_state = state
+topic_set = set
+topic_availability = availability

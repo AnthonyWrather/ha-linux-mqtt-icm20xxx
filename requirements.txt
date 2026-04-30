@@ -1,0 +1,5 @@
+RPi.GPIO
+adafruit-circuitpython-icm20x
+paho-mqtt
+configparser
+icm20948
